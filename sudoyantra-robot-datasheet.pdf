@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2568 >>
+stream
+BT /F2 10 Tf 50 790 Td (SUDOYANTRA) Tj ET
+BT /F2 21 Tf 50 766 Td (Solar Cleaning Robot) Tj ET
+BT /F1 11 Tf 50 746 Td (Technical datasheet | waterless, rail-less module cleaning) Tj ET
+BT /F2 12 Tf 50 710 Td (Core specifications) Tj ET
+BT /F2 10 Tf 50 688 Td (Operational weight) Tj ET
+BT /F1 10 Tf 250 688 Td (Under 20 kg) Tj ET
+0.6 w 50 681 m 545 681 l S
+BT /F2 10 Tf 50 664 Td (Cleaning method) Tj ET
+BT /F1 10 Tf 250 664 Td (Dry brush, zero water) Tj ET
+0.6 w 50 657 m 545 657 l S
+BT /F2 10 Tf 50 640 Td (Peak current draw) Tj ET
+BT /F1 10 Tf 250 640 Td (3 A) Tj ET
+0.6 w 50 633 m 545 633 l S
+BT /F2 10 Tf 50 616 Td (Climb angle) Tj ET
+BT /F1 10 Tf 250 616 Td (Up to 30 degrees) Tj ET
+0.6 w 50 609 m 545 609 l S
+BT /F2 10 Tf 50 592 Td (Panel gap tolerance) Tj ET
+BT /F1 10 Tf 250 592 Td (50 mm) Tj ET
+0.6 w 50 585 m 545 585 l S
+BT /F2 10 Tf 50 568 Td (Ingress protection) Tj ET
+BT /F1 10 Tf 250 568 Td (IP65) Tj ET
+0.6 w 50 561 m 545 561 l S
+BT /F2 10 Tf 50 544 Td (Connectivity) Tj ET
+BT /F1 10 Tf 250 544 Td (LoRaWAN up to 15 km, Wi-Fi and SIM control options) Tj ET
+0.6 w 50 537 m 545 537 l S
+BT /F2 10 Tf 50 520 Td (Setup) Tj ET
+BT /F1 10 Tf 250 520 Td (Under 10 minutes, one operator) Tj ET
+0.6 w 50 513 m 545 513 l S
+BT /F2 10 Tf 50 496 Td (Row transfer) Tj ET
+BT /F1 10 Tf 250 496 Td (Automated 90 degree V-track, 60 m short rows) Tj ET
+0.6 w 50 489 m 545 489 l S
+BT /F2 10 Tf 50 472 Td (Service) Tj ET
+BT /F1 10 Tf 250 472 Td (Quick-swap modules, 2-year extended warranty) Tj ET
+0.6 w 50 465 m 545 465 l S
+BT /F2 12 Tf 50 434 Td (Field record) Tj ET
+BT /F1 10 Tf 56 412 Td (- 50 robots deployed at NTPC Devikot \(234 MW\)) Tj ET
+BT /F1 10 Tf 56 394 Td (- 20+ km continuous field run; tested up to 65 C) Tj ET
+BT /F1 10 Tf 56 376 Td (- Deployments at HUL, AM/NS India, AVO UPS and partner operators) Tj ET
+BT /F1 10 Tf 56 358 Td (- Utility, rooftop, floating and agrivoltaic configurations) Tj ET
+BT /F2 12 Tf 50 326 Td (Deployment process) Tj ET
+BT /F1 10 Tf 56 304 Td (1. Site review: module type, tilt, row length and access) Tj ET
+BT /F1 10 Tf 56 286 Td (2. Live demonstration on a comparable array) Tj ET
+BT /F1 10 Tf 56 268 Td (3. Commissioning, operator training and documentation) Tj ET
+BT /F1 10 Tf 56 250 Td (4. Remote fleet monitoring with quick-swap spares) Tj ET
+BT /F2 10 Tf 50 212 Td (SudoYantra India Pvt. Ltd. | Delhi, India) Tj ET
+BT /F1 10 Tf 50 196 Td (vaibhav@sudoyantra.com | +91 931 848 3909 | www.sudoyantra.com) Tj ET
+BT /F1 9 Tf 50 180 Td (Configuration subject to site survey. Specifications from SudoYantra product records.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002871 00000 n 
+0000002941 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3016
+%%EOF
